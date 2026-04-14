@@ -1,0 +1,51 @@
+Team Name,League/Confed,Country,Stadium,Key Statistic,Status (April 2026),Category
+Bayern Munich,Bundesliga,Germany,Allianz Arena,98.6 SPI Rating,1st in Bundesliga (72 pts),Club
+Arsenal,Premier League,England,Emirates Stadium,98.3 SPI Rating,1st in Premier League (75 pts),Club
+Real Madrid,La Liga,Spain,Santiago Bernabéu,97.9 SPI Rating,1st in La Liga (80 pts),Club
+Manchester City,Premier League,England,Etihad Stadium,97.4 SPI Rating,2nd in Premier League (73 pts),Club
+Paris Saint-Germain,Ligue 1,France,Parc des Princes,96.7 SPI Rating,1st in Ligue 1 (68 pts),Club
+Inter Milan,Serie A,Italy,San Siro,95.2 SPI Rating,1st in Serie A (77 pts),Club
+Bayer Leverkusen,Bundesliga,Germany,BayArena,94.8 SPI Rating,2nd in Bundesliga (65 pts),Club
+Liverpool,Premier League,England,Anfield,94.5 SPI Rating,3rd in Premier League (70 pts),Club
+Barcelona,La Liga,Spain,Camp Nou (Renovated),93.8 SPI Rating,2nd in La Liga (71 pts),Club
+Borussia Dortmund,Bundesliga,Germany,Signal Iduna Park,92.1 SPI Rating,3rd in Bundesliga (60 pts),Club
+Aston Villa,Premier League,England,Villa Park,90.4 SPI Rating,4th in Premier League (62 pts),Club
+Inter Miami CF,MLS,USA,Chase Stadium,2.4 Goals/Match,1st in MLS Eastern Conference,MLS
+Nashville SC,MLS,USA,Geodis Park,1.9 xG/Match,2nd in MLS Eastern Conference,MLS
+Vancouver Whitecaps,MLS,Canada,BC Place,2.8 Goals/Match,1st in MLS Western Conference,MLS
+San Diego FC,MLS,USA,Snapdragon Stadium,64.2% Possession,3rd in MLS Western Conference,MLS
+Los Angeles FC,MLS,USA,BMO Stadium,0.8 Goals Allowed/Match,2nd in MLS Western Conference,MLS
+Seattle Sounders,MLS,USA,Lumen Field,42,000 Avg Attendance,5th in MLS Western Conference,MLS
+Atlanta United,MLS,USA,Mercedes-Benz Stadium,Highest Revenue 2025,4th in MLS Eastern Conference,MLS
+Charlotte FC,MLS,USA,Bank of America Stadium,5 Clean Sheets,6th in MLS Eastern Conference,MLS
+Argentina,CONMEBOL,Argentina,Estádio Monumental,2150 FIFA Pts,Qualified: World Cup Group A,National
+France,UEFA,France,Stade de France,2110 FIFA Pts,Qualified: World Cup Group B,National
+Brazil,CONMEBOL,Brazil,Maracanã,2080 FIFA Pts,Qualified: World Cup Group C,National
+England,UEFA,England,Wembley Stadium,2050 FIFA Pts,Qualified: World Cup Group D,National
+Ecuador,CONMEBOL,Ecuador,Estadio Rodrigo Paz Delgado,1980 FIFA Pts,Qualified: World Cup Group E,National
+Spain,UEFA,Spain,Santiago Bernabéu,1960 FIFA Pts,Qualified: World Cup Group F,National
+USA,CONCACAF,USA,SoFi Stadium,1920 FIFA Pts,Qualified: World Cup Group A (Host),National
+Mexico,CONCACAF,Mexico,Estadio Azteca,1890 FIFA Pts,Qualified: World Cup Group B (Host),National
+Canada,CONCACAF,Canada,BMO Field,1850 FIFA Pts,Qualified: World Cup Group C (Host),National
+Morocco,CAF,Morocco,Adrar Stadium,1755 FIFA Pts,Qualified: World Cup Group C,National
+South Korea,AFC,South Korea,Seoul World Cup,1740 FIFA Pts,Qualified: World Cup Group G,National
+Japan,AFC,Japan,Saitama Stadium,1735 FIFA Pts,Qualified: World Cup Group H,National
+Benfica,Primeira Liga,Portugal,Estádio da Luz,88.5 SPI Rating,1st in Primeira Liga,Club
+Sporting CP,Primeira Liga,Portugal,Estádio José Alvalade,87.2 SPI Rating,2nd in Primeira Liga,Club
+PSV Eindhoven,Eredivisie,Netherlands,Philips Stadion,86.4 SPI Rating,1st in Eredivisie,Club
+Feyenoord,Eredivisie,Netherlands,De Kuip,85.1 SPI Rating,2nd in Eredivisie,Club
+AC Milan,Serie A,Italy,San Siro,89.9 SPI Rating,3rd in Serie A,Club
+Juventus,Serie A,Italy,Allianz Stadium,88.3 SPI Rating,2nd in Serie A,Club
+RB Leipzig,Bundesliga,Germany,Red Bull Arena,89.5 SPI Rating,4th in Bundesliga,Club
+Atletico Madrid,La Liga,Spain,Metropolitano,91.2 SPI Rating,3rd in La Liga,Club
+Girona,La Liga,Spain,Montilivi,84.6 SPI Rating,5th in La Liga,Club
+Napoli,Serie A,Italy,Diego Armando Maradona,86.7 SPI Rating,4th in Serie A,Club
+Newcastle United,Premier League,England,St. James' Park,88.9 SPI Rating,6th in Premier League,Club
+Tottenham Hotspur,Premier League,England,Tottenham Stadium,89.1 SPI Rating,5th in Premier League,Club
+FC Porto,Primeira Liga,Portugal,Estádio do Dragão,84.2 SPI Rating,3rd in Primeira Liga,Club
+Ajax,Eredivisie,Netherlands,Johan Cruyff Arena,81.5 SPI Rating,4th in Eredivisie,Club
+Uruguay,CONMEBOL,Uruguay,Centenario,1940 FIFA Pts,Qualified: World Cup Group D,National
+Senegal,CAF,Senegal,Stade Me. Abdoulaye Wade,1720 FIFA Pts,Qualified: World Cup Group F,National
+Iran,AFC,Iran,Azadi Stadium,1690 FIFA Pts,Qualified: World Cup Group E,National
+Australia,AFC,Australia,Accor Stadium,1675 FIFA Pts,Qualified: World Cup Group G,National
+Colombia,CONMEBOL,Colombia,Estadio Metropolitano,1880 FIFA Pts,Qualified: World Cup Group H,National
